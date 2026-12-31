@@ -1,0 +1,24 @@
+description: Taux zéro de la TVA (exportations et opérations assimilées)
+metadata:
+  unit: /1
+  reference:
+    2012-01-01:
+      title: >-
+        Ordonnance-loi n° 10/001 du 20 août 2010 portant institution de la taxe sur la valeur ajoutée, art. 35 (taux
+        zéro réservé aux exportations et opérations assimilées), application au 1er janvier 2012 — Journal officiel,
+        première partie, n° 1 du 1er janvier 2011, republiée au n° spécial du 20 janvier 2012, col. 3. VALEUR NON
+        ÉTABLIE (étape au statut « annonce » dans la fiche) : rédaction d'origine de l'art. 35 non lue sur une copie
+        officielle.
+      href: https://journalofficiel.cd/publication/019ee244-c4ab-71a1-bee7-2dc2f83df63a/apercu
+    2022-01-01:
+      title: >-
+        Loi de finances n° 21/029 du 31 décembre 2021 pour l'exercice 2022, art. 16 (art. 35 de l'ordonnance-loi
+        n° 10/001 : taux zéro des exportations) — Journal officiel, n° spécial du 13 janvier 2022
+      href: https://www.budget.gouv.cd/wp-content/uploads/budget2024/projet/document_11_depenses_fiscales_2022_impr.pdf
+  documentation: >-
+    Le taux zéro vise surtout les exportations ; un ménage qui achète un bien au taux zéro ne supporte pas de TVA.
+values:
+  2012-01-01:
+    value: 0
+  2022-01-01:
+    value: 0

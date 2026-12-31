@@ -1,0 +1,164 @@
+# Impôt sur les rémunérations. Barème annuel appliqué à 12 x la rémunération imposable du mois, puis / 12.
+# Impôt cumulé du barème 2013 aux seuils (ord.-loi n° 004/2012, art. 84) :
+#   524 160 : 0 ; 1 428 000 : 903 840 x 0,15 = 135 576 ; 2 700 000 : + 1 272 000 x 0,20 = 389 976 ;
+#   4 620 000 : + 1 920 000 x 0,225 = 821 976 ; 7 260 000 : + 2 640 000 x 0,25 = 1 481 976 ;
+#   10 260 000 : + 3 000 000 x 0,30 = 2 381 976 ; 13 908 000 : + 3 648 000 x 0,325 = 3 567 576 ;
+#   16 824 000 : + 2 916 000 x 0,35 = 4 588 176 ; 22 956 000 : + 6 132 000 x 0,375 = 6 887 676 ; puis 40 %.
+# Barème à quatre tranches (2020 et 2026) : 1 944 000 : 58 320 ; 21 600 000 : + 19 656 000 x 0,15 = 3 006 720 ;
+#   43 200 000 : + 21 600 000 x 0,30 = 9 486 720 ; puis 40 %.
+
+- name: 2013, haut de la tranche à 0 %, impôt minimal de 1 500 FC
+  period: 2013-06
+  absolute_error_margin: 0.01
+  input:
+    remuneration_imposable: 43680
+  output:
+    # 12 x 43 680 = 524 160 : barème 0 ; minimum mensuel 1 500
+    impot_remunerations_bareme: 0
+    impot_remunerations: 1500
+
+- name: 2013, haut de la tranche à 15 %, deux personnes à charge
+  period: 2013-06
+  absolute_error_margin: 0.01
+  input:
+    remuneration_imposable: 119000
+    nombre_personnes_a_charge: 2
+  output:
+    # 12 x 119 000 = 1 428 000 : 135 576 / 12 = 11 298 ; plafond 0,3 x 119 000 = 35 700 (ne joue pas)
+    impot_remunerations_bareme: 11298
+    # 0,02 x 2 x 11 298 = 451,92
+    reduction_charges_famille: 451.92
+    # 11 298 - 451,92
+    impot_remunerations: 10846.08
+
+- name: 2013, dix personnes à charge, réduction limitée à neuf
+  period: 2013-06
+  absolute_error_margin: 0.01
+  input:
+    remuneration_imposable: 119000
+    nombre_personnes_a_charge: 10
+  output:
+    # 11 298 x (1 - 0,02 x 9) = 11 298 - 2 033,64
+    impot_remunerations: 9264.36
+
+- name: 2013, haut de la neuvième tranche, le plafond de 30 % joue de peu
+  period: 2013-06
+  absolute_error_margin: 0.01
+  input:
+    remuneration_imposable: 1913000
+  output:
+    # 12 x 1 913 000 = 22 956 000 : 6 887 676 / 12 = 573 973 > 0,3 x 1 913 000 = 573 900
+    impot_remunerations_bareme: 573973
+    impot_remunerations_plafonne: 573900
+    impot_remunerations: 573900
+
+- name: 2013, plafond de 30 % et réduction limitée à la septième tranche
+  period: 2013-06
+  # marge relative : variables en float32 (environ 7 chiffres significatifs)
+  relative_error_margin: 0.000001
+  input:
+    remuneration_imposable: 3000000
+    nombre_personnes_a_charge: 3
+  output:
+    # 12 x 3 000 000 = 36 000 000 : 6 887 676 + 13 044 000 x 0,4 = 12 105 276 ; / 12 = 1 008 773
+    impot_remunerations_bareme: 1008773
+    # plafond 0,3 x 3 000 000 = 900 000
+    impot_remunerations_plafonne: 900000
+    # base de la réduction : min(900 000 ; 3 567 576 / 12 = 297 298) = 297 298 ; 0,06 x 297 298 = 17 837,88
+    reduction_charges_famille: 17837.88
+    impot_remunerations: 882162.12
+
+- name: Pas d'impôt minimal sans rémunération
+  period: 2013-06
+  absolute_error_margin: 0.01
+  input:
+    remuneration_imposable: 0
+  output:
+    impot_remunerations: 0
+
+- name: 2019 encore au barème de 2013 (barème à quatre tranches daté de 2020)
+  period: 2019-06
+  absolute_error_margin: 0.01
+  input:
+    remuneration_imposable: 119000
+  output:
+    impot_remunerations: 11298
+
+- name: Barème à quatre tranches, haut de la tranche à 3 %
+  period: 2021-03
+  absolute_error_margin: 0.01
+  input:
+    remuneration_imposable: 162000
+    nombre_personnes_a_charge: 1
+  output:
+    # 12 x 162 000 = 1 944 000 x 0,03 = 58 320 ; / 12 = 4 860 ; x (1 - 0,02) = 4 762,8
+    impot_remunerations_bareme: 4860
+    impot_remunerations: 4762.8
+
+- name: Barème à quatre tranches, impôt minimal de 2 000 FC
+  period: 2021-03
+  absolute_error_margin: 0.01
+  input:
+    remuneration_imposable: 50000
+  output:
+    # 600 000 x 0,03 = 18 000 ; / 12 = 1 500 < 2 000
+    impot_remunerations_bareme: 1500
+    impot_remunerations: 2000
+
+- name: Barème à quatre tranches, haut de la tranche à 15 %
+  period: 2021-03
+  absolute_error_margin: 0.01
+  input:
+    remuneration_imposable: 1800000
+  output:
+    # 12 x 1 800 000 = 21 600 000 : 3 006 720 / 12 = 250 560 ; plafond 540 000
+    impot_remunerations: 250560
+
+- name: Barème à quatre tranches, plafond de 30 % puis réduction sans limite de tranche
+  period: 2021-03
+  absolute_error_margin: 0.01
+  input:
+    remuneration_imposable: 10000000
+    nombre_personnes_a_charge: 2
+  output:
+    # 120 000 000 : 9 486 720 + 76 800 000 x 0,4 = 40 206 720 ; / 12 = 3 350 560 > plafond 3 000 000
+    impot_remunerations_bareme: 3350560
+    impot_remunerations_plafonne: 3000000
+    # 3 000 000 x (1 - 0,04)
+    impot_remunerations: 2880000
+
+- name: IRPP 2026, même barème, ni réduction ni minimum établis
+  period: 2026-02
+  absolute_error_margin: 0.01
+  input:
+    remuneration_imposable: 1800000
+    nombre_personnes_a_charge: 2
+  output:
+    # 250 560, réduction non établie sous l'IRPP
+    reduction_charges_famille: 0
+    impot_remunerations: 250560
+
+- name: IRPP 2026, petite rémunération sans impôt minimal
+  period: 2026-02
+  absolute_error_margin: 0.01
+  input:
+    remuneration_imposable: 50000
+  output:
+    # 600 000 x 0,03 / 12
+    impot_remunerations: 1500
+
+- name: IRPP 2026, plafond de 30 %
+  period: 2026-02
+  absolute_error_margin: 0.01
+  input:
+    remuneration_imposable: 10000000
+  output:
+    impot_remunerations: 3000000
+
+- name: Pas d'impôt avant 2013 (barèmes non établis)
+  period: 2012-12
+  absolute_error_margin: 0.01
+  input:
+    remuneration_imposable: 119000
+  output:
+    impot_remunerations: 0

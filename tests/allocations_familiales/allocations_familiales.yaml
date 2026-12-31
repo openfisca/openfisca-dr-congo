@@ -1,0 +1,35 @@
+# Allocation familiale de la CNSS : 8 100 FC par enfant bénéficiaire et par mois depuis le 1er janvier 2019.
+
+- name: Pas d'allocation avant 2019 (montant non établi)
+  period: 2018-12
+  absolute_error_margin: 0.01
+  input:
+    nombre_enfants_beneficiaires_cnss: 3
+  output:
+    allocations_familiales_cnss: 0
+
+- name: Trois enfants au premier mois
+  period: 2019-01
+  absolute_error_margin: 0.01
+  input:
+    nombre_enfants_beneficiaires_cnss: 3
+  output:
+    # 3 x 8 100
+    allocations_familiales_cnss: 24300
+
+- name: Cinq enfants, sans limite de nombre
+  period: 2025-06
+  absolute_error_margin: 0.01
+  input:
+    nombre_enfants_beneficiaires_cnss: 5
+  output:
+    # 5 x 8 100
+    allocations_familiales_cnss: 40500
+
+- name: Aucun enfant
+  period: 2026-02
+  absolute_error_margin: 0.01
+  input:
+    nombre_enfants_beneficiaires_cnss: 0
+  output:
+    allocations_familiales_cnss: 0

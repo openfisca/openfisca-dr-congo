@@ -1,0 +1,8 @@
+description: Taxe sur la valeur ajoutée (TVA)
+metadata:
+  documentation: >-
+    La TVA, instituée par l'ordonnance-loi n° 10/001 du 20 août 2010, s'applique à compter du 1er janvier 2012 ; elle
+    remplace l'impôt sur le chiffre d'affaires (ICA, ordonnance-loi n° 69/058 du 5 décembre 1969), non modélisé.
+    Les suspensions de perception par décret (décrets n° 22/30, 22/31 et 24/07) ne modifient pas les taux ; leurs
+    listes de biens ne sont pas établies dans le guide : la classification des achats est laissée à l'utilisateur.
+    Valeurs et sources : guide RDC, fiche dispositifs/tva.yml.

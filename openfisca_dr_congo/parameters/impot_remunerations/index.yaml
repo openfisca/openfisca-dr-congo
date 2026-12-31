@@ -1,0 +1,9 @@
+description: Impôt professionnel sur les rémunérations (IPR), puis impôt sur le revenu des personnes physiques (IRPP)
+metadata:
+  documentation: >-
+    L'IPR est une cédule de l'ordonnance-loi n° 69/009 du 10 février 1969 relative aux impôts cédulaires sur les
+    revenus, retenue chaque mois par l'employeur (art. 84 et 89). La loi n° 23/053 du 30 novembre 2023 le remplace
+    au 1er janvier 2026 par l'IRPP, dont l'impôt sur les salaires reste retenu chaque mois (art. 118, 119, 153).
+    Barèmes antérieurs à 2013 non établis dans le guide, donc absents. Le contenu de l'ordonnance-loi n° 13/008 du
+    23 février 2013, qui modifie de nouveau les art. 84 et 89, n'est pas établi. Valeurs et sources : guide RDC,
+    fiche dispositifs/impot-revenu.yml et chapitre fiscalite/_ipr.qmd.

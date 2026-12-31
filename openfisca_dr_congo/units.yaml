@@ -1,0 +1,32 @@
+# Unités des paramètres, lues par l'explorateur de la législation
+# (legislation-parameters-explorer, UNITS_FILE_PATH) et par json-model.
+- name: /1
+  label:
+    one: pour cent
+    other: pour cent
+  ratio: true
+  short_label: "%"
+- name: currency-CDF
+  label:
+    one: franc congolais
+    other: francs congolais
+  short_label: FC
+- name: year
+  label:
+    one: an
+    other: ans
+  short_label:
+    one: an
+    other: ans
+- name: month
+  label:
+    one: mois
+    other: mois
+- name: day
+  label:
+    one: jour
+    other: jours
+- name: person
+  label:
+    one: personne
+    other: personnes

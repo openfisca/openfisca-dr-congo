@@ -1,0 +1,20 @@
+description: Allocation familiale de la CNSS par enfant bénéficiaire et par mois
+metadata:
+  unit: currency-CDF
+  reference:
+    2019-01-01:
+      title: >-
+        Arrêté ministériel n° 137/CAB/MINETAT/MTEPS/01/2018 du 8 novembre 2018 déterminant le montant, les modalités
+        de paiement des allocations familiales et les conditions de leur interruption, art. 3 (8 100 FC par mois pour
+        chaque enfant bénéficiaire), art. 4 (paiement trimestriel à terme échu) et art. 10 (effet au 1er janvier 2019)
+        — Journal officiel, n° spécial du 5 décembre 2018, p. 63-65
+      href: https://cnss.cd/wp-content/uploads/2024/04/Recueil-de-textes-legal-reglementaires-et-mesures-dexecution-de-la-loi-16-009-du-15-juillet-2016.pdf
+  documentation: >-
+    Branche des prestations aux familles créée par la loi n° 16/009 du 15 juillet 2016 (art. 34, 35, 50, 53, 54, 56) :
+    enfants à charge sans limite de nombre, jusqu'à 25 ans au plus, assuré justifiant de trois mois consécutifs
+    d'activité. Aucune revalorisation au catalogue du Journal officiel. Allocations prénatales (arrêté n° 144) et
+    allocations familiales minima dues par l'employeur (droit du travail) non modélisées. Fiche
+    dispositifs/allocations-familiales.yml.
+values:
+  2019-01-01:
+    value: 8100

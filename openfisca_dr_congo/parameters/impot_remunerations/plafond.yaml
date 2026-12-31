@@ -1,0 +1,23 @@
+description: Plafond de l'impôt sur les rémunérations, en part du revenu imposable
+metadata:
+  unit: /1
+  reference:
+    2013-01-01:
+      title: >-
+        Ordonnance-loi n° 004/2012 du 21 septembre 2012, art. 84 (« En aucun cas, l'impôt total ne peut excéder 30 %
+        du revenu imposable ») et art. 5 (effet à l'exercice fiscal 2013) — Journal officiel, n° spécial du
+        24 septembre 2012
+      href: https://dgi.gouv.cd/wp-content/uploads/2025/10/ord-loi-004.pdf
+    2026-01-01:
+      title: >-
+        Loi n° 23/053 du 30 novembre 2023 relative à l'impôt sur les sociétés et à l'impôt sur le revenu des
+        personnes physiques, art. 118 (plafond de 30 % du revenu imposable) et art. 153 — Journal officiel, première
+        partie, n° spécial du 29 décembre 2023
+      href: https://dgi.gouv.cd/wp-content/uploads/2025/09/loi-is-et-Irpp.pdf
+  documentation: >-
+    Le Code des impôts mis à jour au 10 juillet 2023 garde le même plafond de 30 % avec le barème à quatre tranches.
+values:
+  2013-01-01:
+    value: 0.30
+  2026-01-01:
+    value: 0.30

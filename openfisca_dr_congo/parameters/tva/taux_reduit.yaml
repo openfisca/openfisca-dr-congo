@@ -1,0 +1,25 @@
+description: Taux réduit de la TVA, en part du prix hors taxe
+metadata:
+  unit: /1
+  reference:
+    2022-01-01:
+      title: >-
+        Loi de finances n° 21/029 du 31 décembre 2021 pour l'exercice 2022, art. 16 (art. 35 de l'ordonnance-loi
+        n° 10/001 : taux réduit de 8 % sur une liste de produits de première nécessité) — Journal officiel,
+        n° spécial du 13 janvier 2022 ; liste votée non lue (rédaction lue sur le projet de loi)
+      href: https://www.budget.gouv.cd/wp-content/uploads/budget2024/projet/document_11_depenses_fiscales_2022_impr.pdf
+    2023-01-01:
+      title: >-
+        Loi de finances n° 22/071 du 28 décembre 2022 pour l'exercice 2023, art. 35 de l'ordonnance-loi n° 10/001
+        (taux réduit de 8 % sur 24 positions tarifaires et les billets d'avion du trafic aérien national) — Journal
+        officiel, n° spécial du 6 janvier 2023 ; lu sur le Code des impôts DGI mis à jour au 10 juillet 2023,
+        p. 225-227
+      href: https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf
+  documentation: >-
+    Pas de taux réduit avant le 1er janvier 2022 (taux unique de 16 % et taux zéro). Les produits concernés sont
+    classés par l'utilisateur.
+values:
+  2022-01-01:
+    value: 0.08
+  2023-01-01:
+    value: 0.08

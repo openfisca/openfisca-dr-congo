@@ -1,0 +1,51 @@
+# TVA supportée par les ménages. Dépenses TTC ; taxe = TTC x t / (1 + t). Calculs à la main en commentaire.
+
+- name: Pas de TVA avant le 1er janvier 2012
+  period: 2011-12
+  absolute_error_margin: 0.01
+  input:
+    depenses_tva_taux_normal: 11600
+  output:
+    tva: 0
+
+- name: Premier mois de TVA, taux unique de 16 %
+  period: 2012-01
+  absolute_error_margin: 0.01
+  input:
+    depenses_tva_taux_normal: 11600
+  output:
+    # 11 600 x 0,16 / 1,16
+    tva_taux_normal: 1600
+
+- name: Pas de taux réduit avant 2022
+  period: 2021-12
+  absolute_error_margin: 0.01
+  input:
+    depenses_tva_taux_reduit: 10800
+  output:
+    tva_taux_reduit: 0
+
+- name: Trois taux en 2023
+  period: 2023-03
+  absolute_error_margin: 0.01
+  input:
+    depenses_tva_taux_normal: 11600
+    depenses_tva_taux_reduit: 10800
+    depenses_tva_taux_zero: 5000
+  output:
+    # 11 600 x 0,16 / 1,16 = 1 600
+    tva_taux_normal: 1600
+    # 10 800 x 0,08 / 1,08 = 800
+    tva_taux_reduit: 800
+    tva_taux_zero: 0
+    # 1 600 + 800 + 0
+    tva: 2400
+
+- name: Taux réduit au premier mois de 2022
+  period: 2022-01
+  absolute_error_margin: 0.01
+  input:
+    depenses_tva_taux_reduit: 54000
+  output:
+    # 54 000 x 0,08 / 1,08
+    tva_taux_reduit: 4000

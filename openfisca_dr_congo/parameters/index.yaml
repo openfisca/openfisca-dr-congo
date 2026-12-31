@@ -1,0 +1,7 @@
+description: Législation de la République démocratique du Congo
+metadata:
+  documentation: >-
+    Valeurs et sources reprises des fiches du guide des politiques publiques de la RDC (dispositifs/*.yml). Règle de
+    lecture du guide (Q398 a) : la référence au Journal officiel vient du catalogue officiel journalofficiel.cd ; le
+    texte est lu sur la copie de l'administration émettrice (DGI, Ministère du Budget, CNSS), reproduction du JO.
+    Une valeur dont l'étape porte le statut « annonce » dans la fiche est signalée comme non établie.

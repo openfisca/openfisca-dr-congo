@@ -1,0 +1,85 @@
+description: Taux des cotisations du régime général
+pensions_salarie:
+  description: Pensions, part du travailleur
+  metadata:
+    unit: /1
+    reference:
+      1992-08-20:
+        title: >-
+          Ordonnance n° 92-088 du 20 août 1992 portant modification des articles 14 et 15 du décret-loi du
+          29 juin 1961 organique de la sécurité sociale, art. 1er (pensions 7 %) et art. 2 (3,5 % à la charge du
+          travailleur) — Journal officiel de la République du Zaïre, n° 17 du 31 août 1992
+        href: https://journalofficiel.cd/publication/019ee247-87e0-723d-b7e3-e1bb4e3b21ad/apercu
+      2019-01-01:
+        title: >-
+          Décret n° 18/041 du 24 novembre 2018 fixant les taux de cotisations dues à la Caisse nationale de sécurité
+          sociale, art. 2 à 4 (pensions 10 %, dont 5 % à la charge du travailleur) et art. 10 (application au
+          1er janvier 2019) — Journal officiel, n° spécial du 5 décembre 2018, p. 59-61
+        href: https://cnss.cd/wp-content/uploads/2024/04/Recueil-de-textes-legal-reglementaires-et-mesures-dexecution-de-la-loi-16-009-du-15-juillet-2016.pdf
+  values:
+    1992-08-20:
+      value: 0.035
+    2019-01-01:
+      value: 0.05
+pensions_employeur:
+  description: Pensions, part de l'employeur
+  metadata:
+    unit: /1
+    reference:
+      1992-08-20:
+        title: >-
+          Ordonnance n° 92-088 du 20 août 1992, art. 1er (pensions 7 %) et art. 2 (3,5 % à la charge de
+          l'employeur) — Journal officiel de la République du Zaïre, n° 17 du 31 août 1992
+        href: https://journalofficiel.cd/publication/019ee247-87e0-723d-b7e3-e1bb4e3b21ad/apercu
+      2019-01-01:
+        title: >-
+          Décret n° 18/041 du 24 novembre 2018, art. 2 à 4 (pensions 10 %, dont 5 % à la charge de l'employeur) et
+          art. 10 (application au 1er janvier 2019) — Journal officiel, n° spécial du 5 décembre 2018, p. 59-61
+        href: https://cnss.cd/wp-content/uploads/2024/04/Recueil-de-textes-legal-reglementaires-et-mesures-dexecution-de-la-loi-16-009-du-15-juillet-2016.pdf
+  values:
+    1992-08-20:
+      value: 0.035
+    2019-01-01:
+      value: 0.05
+risques_professionnels:
+  description: Risques professionnels, à la charge de l'employeur
+  metadata:
+    unit: /1
+    reference:
+      1992-08-20:
+        title: >-
+          Ordonnance n° 92-088 du 20 août 1992, art. 1er (risques professionnels 1,5 %) — Journal officiel de la
+          République du Zaïre, n° 17 du 31 août 1992 ; taux repris par le décret n° 18/041 du 24 novembre 2018,
+          art. 5 (Journal officiel, n° spécial du 5 décembre 2018)
+        href: https://journalofficiel.cd/publication/019ee247-87e0-723d-b7e3-e1bb4e3b21ad/apercu
+    documentation: >-
+      Majoration jusqu'au double pour l'employeur qui ne se conforme pas à la loi (décret n° 18/041) non modélisée.
+  values:
+    1992-08-20:
+      value: 0.015
+prestations_familles:
+  description: Allocations familiales, puis prestations aux familles, à la charge de l'employeur
+  metadata:
+    unit: /1
+    reference:
+      1992-08-20:
+        title: >-
+          Ordonnance-loi n° 92-089 du 20 août 1992 portant modification du taux de cotisation de la branche des
+          allocations familiales, art. 1er (« ramené de 16,7 % à 4 % à charge exclusivement de l'employeur ») —
+          Journal officiel de la République du Zaïre, n° 17 du 31 août 1992
+        href: https://journalofficiel.cd/publication/019ee247-87f5-725d-b6f0-768f28d2ab44/apercu
+      2019-01-01:
+        title: >-
+          Décret n° 18/041 du 24 novembre 2018, art. 2 à 4 (prestations aux familles 6,5 % à la charge exclusive de
+          l'employeur) et art. 10 (application au 1er janvier 2019) — Journal officiel, n° spécial du
+          5 décembre 2018, p. 59-61
+        href: https://cnss.cd/wp-content/uploads/2024/04/Recueil-de-textes-legal-reglementaires-et-mesures-dexecution-de-la-loi-16-009-du-15-juillet-2016.pdf
+    documentation: >-
+      De 1992 à 2018, le taux de 4 % n'est dû que par les employeurs soumis au régime de compensation (arrêté
+      n° 049 du 23 août 1992, art. 2) puis, selon les textes, dans tout le pays ou dans l'ex-Katanga : champ laissé à
+      l'utilisateur (variable soumis_allocations_familiales).
+  values:
+    1992-08-20:
+      value: 0.04
+    2019-01-01:
+      value: 0.065

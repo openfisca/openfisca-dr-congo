@@ -1,0 +1,72 @@
+description: Réduction de l'impôt sur les rémunérations pour charges de famille
+metadata:
+  documentation: >-
+    L'impôt est réduit de 2 % par personne à charge, neuf au plus (ord.-loi n° 69/009, art. 89). En 2013, la
+    réduction est refusée sur la part du revenu au-delà de la septième tranche du barème. Sous l'IRPP (2026), la
+    réduction n'est pas établie par le guide : les paramètres s'arrêtent au 31 décembre 2025. Fiche
+    dispositifs/impot-revenu.yml, paramètre reduction_charges.
+taux_par_personne:
+  description: Réduction de l'impôt par personne à charge
+  metadata:
+    unit: /1
+    reference:
+      2013-01-01:
+        title: >-
+          Ordonnance-loi n° 004/2012 du 21 septembre 2012, art. 89 (réduction de 2 % par personne à charge) et
+          art. 5 — Journal officiel, n° spécial du 24 septembre 2012
+        href: https://dgi.gouv.cd/wp-content/uploads/2025/10/ord-loi-004.pdf
+      2026-01-01:
+        title: >-
+          Loi n° 23/053 du 30 novembre 2023, art. 152 et 153 (abrogation du titre II de l'ordonnance-loi n° 69/009) ;
+          réduction pour charges de famille de l'IRPP non établie dans le guide : aucune valeur.
+        href: https://dgi.gouv.cd/wp-content/uploads/2025/09/loi-is-et-Irpp.pdf
+    documentation: >-
+      Le Code des impôts mis à jour au 10 juillet 2023 garde 2 % par personne, neuf au plus (art. 89).
+  values:
+    2013-01-01:
+      value: 0.02
+    2026-01-01:
+      value: null
+nombre_maximum:
+  description: Nombre maximal de personnes à charge ouvrant droit à la réduction
+  metadata:
+    unit: person
+    reference:
+      2013-01-01:
+        title: >-
+          Ordonnance-loi n° 004/2012 du 21 septembre 2012, art. 89 (neuf personnes à charge au plus) et art. 5 —
+          Journal officiel, n° spécial du 24 septembre 2012
+        href: https://dgi.gouv.cd/wp-content/uploads/2025/10/ord-loi-004.pdf
+      2026-01-01:
+        title: >-
+          Loi n° 23/053 du 30 novembre 2023, art. 152 et 153 ; réduction de l'IRPP non établie dans le guide.
+        href: https://dgi.gouv.cd/wp-content/uploads/2025/09/loi-is-et-Irpp.pdf
+  values:
+    2013-01-01:
+      value: 9
+    2026-01-01:
+      value: null
+seuil_revenu_reduction:
+  description: Revenu imposable annuel au-delà duquel la réduction n'est pas accordée (haut de la septième tranche)
+  metadata:
+    unit: currency-CDF
+    reference:
+      2013-01-01:
+        title: >-
+          Ordonnance-loi n° 004/2012 du 21 septembre 2012, art. 84 et 89 (réduction refusée sur la part du revenu
+          au-delà de la septième tranche, soit au-delà de 13 908 000 FC) et art. 5 — Journal officiel, n° spécial du
+          24 septembre 2012
+        href: https://dgi.gouv.cd/wp-content/uploads/2025/10/ord-loi-004.pdf
+      2020-01-01:
+        title: >-
+          Code des impôts DGI mis à jour au 10 juillet 2023, art. 84 et 89 : le barème n'a plus que quatre tranches
+          et le guide ne mentionne plus de limite à la réduction ; limite non appliquée à partir de la date retenue
+          pour le barème à quatre tranches (non établie, 2019 ou 2020).
+        href: https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf
+    documentation: >-
+      Lecture du modèle : la réduction s'applique à l'impôt calculé sur la part du revenu annuel jusqu'à ce seuil.
+  values:
+    2013-01-01:
+      value: 13908000
+    2020-01-01:
+      value: null

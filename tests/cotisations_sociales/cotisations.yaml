@@ -1,0 +1,64 @@
+# Cotisations du régime général, mensuelles, sur la rémunération brute sans plafond. Calculs à la main en commentaire.
+
+- name: Pas de cotisation modélisée avant le 20 août 1992
+  period: 1992-07
+  absolute_error_margin: 0.01
+  input:
+    remuneration_brute: 500000
+  output:
+    cotisation_pensions_salarie: 0
+    cotisations_employeur: 0
+
+- name: Taux de 1992, dernier mois avant le décret n° 18/041
+  period: 2018-12
+  absolute_error_margin: 0.01
+  input:
+    remuneration_brute: 500000
+  output:
+    # 0,035 x 500 000
+    cotisation_pensions_salarie: 17500
+    cotisation_pensions_employeur: 17500
+    # 0,015 x 500 000
+    cotisation_risques_professionnels: 7500
+    # 0,04 x 500 000
+    cotisation_prestations_familles: 20000
+    # 17 500 + 7 500 + 20 000
+    cotisations_employeur: 45000
+
+- name: Employeur non redevable des allocations familiales avant 2019
+  period: 2015-06
+  absolute_error_margin: 0.01
+  input:
+    remuneration_brute: 500000
+    soumis_allocations_familiales: false
+  output:
+    cotisation_prestations_familles: 0
+    # 17 500 + 7 500
+    cotisations_employeur: 25000
+
+- name: Taux du décret n° 18/041 au 1er janvier 2019
+  period: 2019-01
+  absolute_error_margin: 0.01
+  input:
+    remuneration_brute: 500000
+    soumis_allocations_familiales: false
+  output:
+    # 0,05 x 500 000
+    cotisation_pensions_salarie: 25000
+    cotisation_pensions_employeur: 25000
+    cotisation_risques_professionnels: 7500
+    # 0,065 x 500 000, dû dans tout le pays
+    cotisation_prestations_familles: 32500
+    # 25 000 + 7 500 + 32 500
+    cotisations_employeur: 65000
+
+- name: Haute rémunération, pas de plafond
+  period: 2026-02
+  absolute_error_margin: 0.01
+  input:
+    remuneration_brute: 20000000
+  output:
+    # 0,05 x 20 000 000
+    cotisation_pensions_salarie: 1000000
+    # (0,05 + 0,015 + 0,065) x 20 000 000
+    cotisations_employeur: 2600000

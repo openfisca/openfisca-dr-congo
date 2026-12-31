@@ -1,0 +1,9 @@
+description: Cotisations sociales du régime général (INSS, puis CNSS)
+metadata:
+  documentation: >-
+    Taux en part de la rémunération soumise à cotisation, déplafonnée depuis le 20 août 1992 (ordonnance n° 92-087,
+    art. 1er ; loi n° 16/009, art. 13). L'assiette ne peut être inférieure au salaire minimum interprofessionnel
+    garanti (décret n° 18/041, art. 8) : plancher non modélisé, le guide ne donnant pas le SMIG mensuel. Taux
+    antérieurs au 20 août 1992 (plafonnés) non modélisés. Le champ du taux de 4 % des allocations familiales entre
+    2013 et 2018 hors ex-Katanga n'est pas établi (arrêté n° 049 du 10 décembre 2012 : tout le pays ; décret
+    n° 18/041, art. 10 : ex-Katanga). Valeurs et sources : guide RDC, fiche dispositifs/cotisations-sociales.yml.
