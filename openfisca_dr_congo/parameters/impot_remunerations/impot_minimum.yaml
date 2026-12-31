@@ -9,17 +9,16 @@ metadata:
       href: https://dgi.gouv.cd/wp-content/uploads/2025/10/ord-loi-004.pdf
     2020-01-01:
       title: >-
-        Ordonnance-loi n° 69/009 du 10 février 1969, art. 84, dans sa rédaction issue des lois de finances n° 18/025
-        et n° 19/005 (impôt minimal de 2 000 FC par mois), lu sur le Code des impôts DGI mis à jour au
-        10 juillet 2023, p. 121-124. DATE NON ÉTABLIE (étape au statut « annonce ») : 2019 ou 2020 ; le modèle
-        retient le 1er janvier 2020, date de la fiche.
-      href: https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf
+        Loi de finances n° 19/005 du 31 décembre 2019 pour l'exercice 2020, art. 17 (art. 84 § 4 de l'ordonnance-loi n° 69/009 : impôt minimal de 2 000 FC par mois, après
+        réduction pour charges de famille) et art. 62 (entrée en vigueur au 1er janvier 2020) — Journal officiel, n° spécial du 3 janvier 2020 ; copie certifiée conforme du Ministère du Budget, p. 13 et 34
+      href: https://www.budget.gouv.cd/wp-content/uploads/budget2020/loi_de_finances_2020.pdf
     2026-01-01:
       title: >-
         Loi n° 23/053 du 30 novembre 2023, art. 152 (abrogation du titre II de l'ordonnance-loi n° 69/009) et
         art. 153 ; un impôt minimal de l'IRPP n'est pas établi dans le guide : aucune valeur.
       href: https://dgi.gouv.cd/wp-content/uploads/2025/09/loi-is-et-Irpp.pdf
   documentation: >-
+    La loi de finances n° 18/025 (2019) ne touche pas au minimum de 1 500 FC, qui vaut jusqu'au 31 décembre 2019.
     Appliqué à toute rémunération imposable positive (lecture littérale de l'art. 84). Sous l'IRPP (2026), aucun
     minimum n'est établi par le guide : le paramètre s'arrête au 31 décembre 2025.
 values:

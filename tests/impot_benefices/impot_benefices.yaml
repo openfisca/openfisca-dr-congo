@@ -26,7 +26,7 @@
   output:
     impot_benefices_societe: 35000000
 
-- name: IBP à 30 % (date non établie, 2019 retenu)
+- name: IBP à 30 % au 1er janvier 2019 (loi de finances n° 18/025, art. 17)
   period: 2019
   relative_error_margin: 0.000001
   input:

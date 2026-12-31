@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0
+
+* Impôt sur les rémunérations : barème à quatre tranches daté du 1er janvier 2019 (loi de finances n° 18/025,
+  art. 18 et 50 : première tranche à 0 %), première tranche à 3 % et impôt minimal de 2 000 FC au 1er janvier 2020
+  (loi de finances n° 19/005, art. 17 et 62) ; minimum de 1 500 FC jusqu'à fin 2019 ; limite de la septième tranche
+  sans objet à partir de 2019 ; art. 89 réécrit en 2020 (art. 18 ; exclusion du personnel domestique et des
+  salariés des micro-entreprises non modélisée).
+* Impôt sur les bénéfices des sociétés : taux de 30 % daté du 1er janvier 2019 (loi de finances n° 18/025, art. 17).
+
 ## 0.1.0
 
 * Squelette : entités (menage, individu), arbre des paramètres, unités (franc congolais, currency-CDF), CI sur le

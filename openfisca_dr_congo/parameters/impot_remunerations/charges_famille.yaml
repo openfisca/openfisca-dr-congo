@@ -1,7 +1,7 @@
 description: Réduction de l'impôt sur les rémunérations pour charges de famille
 metadata:
   documentation: >-
-    L'impôt est réduit de 2 % par personne à charge, neuf au plus (ord.-loi n° 69/009, art. 89). En 2013, la
+    L'impôt est réduit de 2 % par personne à charge, neuf au plus (ord.-loi n° 69/009, art. 89). De 2013 à 2018, la
     réduction est refusée sur la part du revenu au-delà de la septième tranche du barème. Sous l'IRPP (2026), la
     réduction n'est pas établie par le guide : les paramètres s'arrêtent au 31 décembre 2025. Fiche
     dispositifs/impot-revenu.yml, paramètre reduction_charges.
@@ -15,6 +15,12 @@ taux_par_personne:
           Ordonnance-loi n° 004/2012 du 21 septembre 2012, art. 89 (réduction de 2 % par personne à charge) et
           art. 5 — Journal officiel, n° spécial du 24 septembre 2012
         href: https://dgi.gouv.cd/wp-content/uploads/2025/10/ord-loi-004.pdf
+      2020-01-01:
+        title: >-
+          Loi de finances n° 19/005 du 31 décembre 2019 pour l'exercice 2020, art. 18 (art. 89 réécrit : 2 % par personne à charge, neuf au plus ; réduction refusée pour le
+          personnel domestique et les salariés des micro-entreprises, exclusion non modélisée) et art. 62 —
+          Journal officiel, n° spécial du 3 janvier 2020 ; copie certifiée conforme du Ministère du Budget, p. 13 et 34
+        href: https://www.budget.gouv.cd/wp-content/uploads/budget2020/loi_de_finances_2020.pdf
       2026-01-01:
         title: >-
           Loi n° 23/053 du 30 novembre 2023, art. 152 et 153 (abrogation du titre II de l'ordonnance-loi n° 69/009) ;
@@ -24,6 +30,8 @@ taux_par_personne:
       Le Code des impôts mis à jour au 10 juillet 2023 garde 2 % par personne, neuf au plus (art. 89).
   values:
     2013-01-01:
+      value: 0.02
+    2020-01-01:
       value: 0.02
     2026-01-01:
       value: null
@@ -57,16 +65,16 @@ seuil_revenu_reduction:
           au-delà de la septième tranche, soit au-delà de 13 908 000 FC) et art. 5 — Journal officiel, n° spécial du
           24 septembre 2012
         href: https://dgi.gouv.cd/wp-content/uploads/2025/10/ord-loi-004.pdf
-      2020-01-01:
+      2019-01-01:
         title: >-
-          Code des impôts DGI mis à jour au 10 juillet 2023, art. 84 et 89 : le barème n'a plus que quatre tranches
-          et le guide ne mentionne plus de limite à la réduction ; limite non appliquée à partir de la date retenue
-          pour le barème à quatre tranches (non établie, 2019 ou 2020).
-        href: https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf
+          Loi de finances n° 18/025 du 13 décembre 2018, art. 18 et 50 : le barème n'a plus que quatre tranches, la
+          clause de la septième tranche de l'art. 89 est sans objet ; Loi de finances n° 19/005 du 31 décembre 2019 pour l'exercice 2020, art. 18, la supprime au
+          1er janvier 2020 — Journal officiel, n° spécial du 21 décembre 2018 ; copie du Ministère du Budget
+        href: https://www.budget.gouv.cd/wp-content/uploads/budget2019/loi_de_finances_2019.pdf
     documentation: >-
       Lecture du modèle : la réduction s'applique à l'impôt calculé sur la part du revenu annuel jusqu'à ce seuil.
   values:
     2013-01-01:
       value: 13908000
-    2020-01-01:
+    2019-01-01:
       value: null
