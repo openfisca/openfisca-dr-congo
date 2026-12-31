@@ -9,6 +9,8 @@ from openfisca_dr_congo.entities import Individu
 TEXTES = [
     "Ordonnance-loi n° 69/009 du 10 février 1969 relative aux impôts cédulaires sur les revenus, art. 84 et 89",
     "Ordonnance-loi n° 004/2012 du 21 septembre 2012, art. 84, 89 et 5",
+    "Loi de finances n° 18/025 du 13 décembre 2018 (exercice 2019), art. 18 et 50",
+    "Loi de finances n° 19/005 du 31 décembre 2019 (exercice 2020), art. 17, 18 et 62",
     "Loi n° 23/053 du 30 novembre 2023 (IRPP), art. 118, 119 et 153",
 ]
 
@@ -84,7 +86,7 @@ class reduction_charges_famille(Variable):
     reference = TEXTES
     documentation = """
         2 % de l'impôt par personne à charge, neuf au plus (art. 89). Lecture du modèle : la réduction porte sur
-        l'impôt plafonné ; en 2013, elle ne porte pas sur la part du revenu au-delà de la septième tranche (13 908 000 FC
+        l'impôt plafonné ; de 2013 à 2018, elle ne porte pas sur la part du revenu au-delà de la septième tranche (13 908 000 FC
         par an), soit sur min(impôt plafonné, barème appliqué au revenu annuel limité à ce seuil). Sous l'IRPP (2026),
         réduction non établie dans le guide : nulle.
         """
@@ -113,8 +115,8 @@ class impot_remunerations(Variable):
     reference = TEXTES
     documentation = """
         Impôt au barème, plafonné à 30 % de la rémunération imposable, diminué de la réduction pour charges de
-        famille, et au moins égal à l'impôt minimal mensuel (1 500 FC en 2013, 2 000 FC dans le Code des impôts de
-        2023) lorsque la rémunération imposable est positive. Pas d'impôt avant 2013 (barèmes non établis).
+        famille, et au moins égal à l'impôt minimal mensuel (1 500 FC de 2013 à 2019, 2 000 FC à partir de 2020,
+        loi de finances n° 19/005, art. 17) lorsque la rémunération imposable est positive. Pas d'impôt avant 2013 (barèmes non établis).
         """
 
     def formula_2013_01_01(individu, period, parameters):

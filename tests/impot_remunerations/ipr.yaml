@@ -76,13 +76,28 @@
   output:
     impot_remunerations: 0
 
-- name: 2019 encore au barème de 2013 (barème à quatre tranches daté de 2020)
+- name: 2019, barème à quatre tranches, tranche à 0 %, impôt minimal de 1 500 FC
   period: 2019-06
   absolute_error_margin: 0.01
   input:
     remuneration_imposable: 119000
   output:
-    impot_remunerations: 11298
+    # 12 x 119 000 = 1 428 000 < 1 944 000 : barème nul ; minimum de 1 500 FC jusqu'à fin 2019
+    impot_remunerations_bareme: 0
+    impot_remunerations: 1500
+
+- name: 2019, tranche à 30 %, sans limite de la septième tranche
+  period: 2019-06
+  absolute_error_margin: 0.01
+  input:
+    remuneration_imposable: 2000000
+    nombre_personnes_a_charge: 2
+  output:
+    # 24 000 000 : 0,15 x 19 656 000 + 0,30 x 2 400 000 = 2 948 400 + 720 000 = 3 668 400 ; / 12 = 305 700
+    # réduction 2 x 2 % x 305 700 = 12 228 ; impôt 293 472
+    impot_remunerations_bareme: 305700
+    reduction_charges_famille: 12228
+    impot_remunerations: 293472
 
 - name: Barème à quatre tranches, haut de la tranche à 3 %
   period: 2021-03

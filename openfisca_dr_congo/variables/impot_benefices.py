@@ -41,8 +41,8 @@ class impot_benefices_societe(Variable):
     reference = TEXTES
     documentation = """
         Taux x bénéfice imposable positif ; à partir de 2026, au moins 1 % du chiffre d'affaires déclaré (art. 57).
-        Pas de valeur avant l'exercice 2013 (taux non établis) ; date du passage de 35 % à 30 % non établie (2019
-        retenu).
+        Pas de valeur avant l'exercice 2013 (taux non établis) ; passage de 35 % à 30 % au 1er janvier 2019
+        (loi de finances n° 18/025, art. 17).
         """
 
     def formula_2013_01_01(individu, period, parameters):

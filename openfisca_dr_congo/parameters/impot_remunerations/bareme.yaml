@@ -13,15 +13,19 @@ metadata:
         16 824 000 ; 37,5 % jusqu'à 22 956 000 ; 40 % au-delà) et art. 5 (effet à l'exercice fiscal 2013) — Journal
         officiel, n° spécial du 24 septembre 2012
       href: https://dgi.gouv.cd/wp-content/uploads/2025/10/ord-loi-004.pdf
+    2019-01-01:
+      title: >-
+        Loi de finances n° 18/025 du 13 décembre 2018 de l'exercice 2019, art. 18 (art. 84 § 1er de
+        l'ordonnance-loi n° 69/009 : 0 % jusqu'à 1 944 000 FC ; 15 % jusqu'à 21 600 000 ; 30 % jusqu'à 43 200 000 ;
+        40 % au-delà) et art. 50 (entrée en vigueur au 1er janvier 2019) — Journal officiel, n° spécial du
+        21 décembre 2018 ; copie du Ministère du Budget, p. 14 et 29
+      href: https://www.budget.gouv.cd/wp-content/uploads/budget2019/loi_de_finances_2019.pdf
     2020-01-01:
       title: >-
-        Ordonnance-loi n° 69/009 du 10 février 1969, art. 84, dans sa rédaction issue des lois de finances n° 18/025
-        du 13 décembre 2018 (Journal officiel, n° spécial du 21 décembre 2018) et n° 19/005 du 31 décembre 2019
-        (Journal officiel, n° spécial du 3 janvier 2020) : 3 % jusqu'à 1 944 000 FC ; 15 % jusqu'à 21 600 000 ; 30 %
-        jusqu'à 43 200 000 ; 40 % au-delà ; lu sur le Code des impôts DGI mis à jour au 10 juillet 2023, p. 121-124.
-        DATE NON ÉTABLIE (étape au statut « annonce ») : le barème date de la loi de finances pour 2019 ou pour 2020 ;
-        le modèle retient le 1er janvier 2020, date de la fiche.
-      href: https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf
+        Loi de finances n° 19/005 du 31 décembre 2019 pour l'exercice 2020, art. 17 (art. 84 § 1er : première tranche
+        portée à 3 %, autres tranches inchangées) et art. 62 (entrée en vigueur au 1er janvier 2020) — Journal
+        officiel, n° spécial du 3 janvier 2020 ; copie certifiée conforme du Ministère du Budget, p. 13 et 34
+      href: https://www.budget.gouv.cd/wp-content/uploads/budget2020/loi_de_finances_2020.pdf
     2026-01-01:
       title: >-
         Loi n° 23/053 du 30 novembre 2023 relative à l'impôt sur les sociétés et à l'impôt sur le revenu des
@@ -37,12 +41,16 @@ brackets:
   - threshold:
       2013-01-01:
         value: 0
+      2019-01-01:
+        value: 0
       2020-01-01:
         value: 0
       2026-01-01:
         value: 0
     rate:
       2013-01-01:
+        value: 0
+      2019-01-01:
         value: 0
       2020-01-01:
         value: 0.03
@@ -51,12 +59,16 @@ brackets:
   - threshold:
       2013-01-01:
         value: 524160
+      2019-01-01:
+        value: 1944000
       2020-01-01:
         value: 1944000
       2026-01-01:
         value: 1944000
     rate:
       2013-01-01:
+        value: 0.15
+      2019-01-01:
         value: 0.15
       2020-01-01:
         value: 0.15
@@ -65,6 +77,8 @@ brackets:
   - threshold:
       2013-01-01:
         value: 1428000
+      2019-01-01:
+        value: 21600000
       2020-01-01:
         value: 21600000
       2026-01-01:
@@ -72,6 +86,8 @@ brackets:
     rate:
       2013-01-01:
         value: 0.20
+      2019-01-01:
+        value: 0.30
       2020-01-01:
         value: 0.30
       2026-01-01:
@@ -79,6 +95,8 @@ brackets:
   - threshold:
       2013-01-01:
         value: 2700000
+      2019-01-01:
+        value: 43200000
       2020-01-01:
         value: 43200000
       2026-01-01:
@@ -86,6 +104,8 @@ brackets:
     rate:
       2013-01-01:
         value: 0.225
+      2019-01-01:
+        value: 0.40
       2020-01-01:
         value: 0.40
       2026-01-01:
@@ -93,60 +113,60 @@ brackets:
   - threshold:
       2013-01-01:
         value: 4620000
-      2020-01-01:
+      2019-01-01:
         value: null
     rate:
       2013-01-01:
         value: 0.25
-      2020-01-01:
+      2019-01-01:
         value: null
   - threshold:
       2013-01-01:
         value: 7260000
-      2020-01-01:
+      2019-01-01:
         value: null
     rate:
       2013-01-01:
         value: 0.30
-      2020-01-01:
+      2019-01-01:
         value: null
   - threshold:
       2013-01-01:
         value: 10260000
-      2020-01-01:
+      2019-01-01:
         value: null
     rate:
       2013-01-01:
         value: 0.325
-      2020-01-01:
+      2019-01-01:
         value: null
   - threshold:
       2013-01-01:
         value: 13908000
-      2020-01-01:
+      2019-01-01:
         value: null
     rate:
       2013-01-01:
         value: 0.35
-      2020-01-01:
+      2019-01-01:
         value: null
   - threshold:
       2013-01-01:
         value: 16824000
-      2020-01-01:
+      2019-01-01:
         value: null
     rate:
       2013-01-01:
         value: 0.375
-      2020-01-01:
+      2019-01-01:
         value: null
   - threshold:
       2013-01-01:
         value: 22956000
-      2020-01-01:
+      2019-01-01:
         value: null
     rate:
       2013-01-01:
         value: 0.40
-      2020-01-01:
+      2019-01-01:
         value: null
