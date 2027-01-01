@@ -49,3 +49,30 @@
   output:
     # 54 000 x 0,08 / 1,08
     tva_taux_reduit: 4000
+
+- name: Taux réduit de 1 % en mars 2026 (loi de finances n° 25/060, art. 46)
+  period: 2026-03
+  absolute_error_margin: 0.01
+  input:
+    depenses_tva_taux_reduit: 10100
+  output:
+    # 10 100 x 0,01 / 1,01
+    tva_taux_reduit: 100
+
+- name: Taux réduit de 8 % en septembre 2026 (loi de finances rectificative n° 26/032, art. 13)
+  period: 2026-09
+  absolute_error_margin: 0.01
+  input:
+    depenses_tva_taux_reduit: 10800
+  output:
+    # 10 800 x 0,08 / 1,08
+    tva_taux_reduit: 800
+
+- name: Août 2026 (le taux est lu au premier jour du mois, avant le 7 août)
+  period: 2026-08
+  absolute_error_margin: 0.01
+  input:
+    depenses_tva_taux_reduit: 10100
+  output:
+    # taux lu au 1er août : 1 % ; 10 100 x 0,01 / 1,01
+    tva_taux_reduit: 100

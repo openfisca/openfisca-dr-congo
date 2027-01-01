@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.0
+
+* TVA : taux réduit des produits de première nécessité à 1 % au 1er janvier 2026 (loi de finances n° 25/060,
+  art. 46 et 88) puis 8 % au 7 août 2026 (loi de finances rectificative n° 26/032, art. 13 et 51, JO n° spécial du
+  17 août 2026) ; taux normal de 16 % daté des mêmes jours. Le modèle n'a qu'un taux réduit : les taux de 5 %
+  (billets d'avion, intrants du ciment) et de 1 % (matières minières, huile de palme, construction publique) de 2026
+  et la base d'imposition comprenant les accises (LFR art. 12) ne sont pas modélisés.
+
 ## 0.2.0
 
 * Impôt sur les rémunérations : barème à quatre tranches daté du 1er janvier 2019 (loi de finances n° 18/025,

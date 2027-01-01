@@ -15,11 +15,35 @@ metadata:
         officiel, n° spécial du 6 janvier 2023 ; lu sur le Code des impôts DGI mis à jour au 10 juillet 2023,
         p. 225-227
       href: https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf
+    2026-01-01:
+      title: >-
+        Loi de finances n° 25/060 du 29 décembre 2025 pour l'exercice 2026, art. 46 (art. 35 de l'ordonnance-loi
+        n° 10/001 : taux réduit de 1 % sur la liste de 24 positions de produits de première nécessité) ; art. 88
+        (entrée en vigueur le 1er janvier 2026) ; copie du Ministère du Budget (volume I recettes), p. 32 à 37 et 53
+        du fichier ; pas de date de publication au Journal officiel (absente du catalogue)
+      href: https://www.budget.gouv.cd/wp-content/uploads/budget2026/lf_2026_recettes.pdf
+    2026-08-07:
+      title: >-
+        Loi de finances rectificative n° 26/032 du 7 août 2026 pour l'exercice 2026, art. 13 (art. 35 de
+        l'ordonnance-loi n° 10/001, par modification de l'art. 46 de la loi de finances 2026 : la liste de première
+        nécessité repasse à 8 %) ; art. 51 (entrée en vigueur à la promulgation, le 7 août 2026) — Journal officiel,
+        première partie, n° spécial du 17 août 2026
+      href: https://journalofficiel.cd/publication/01a25a4b-65e8-73f0-9b61-b7c9538267e1/apercu
   documentation: >-
     Pas de taux réduit avant le 1er janvier 2022 (taux unique de 16 % et taux zéro). Les produits concernés sont
     classés par l'utilisateur.
+    À partir de 2026, le paramètre porte le taux de la liste des produits de première nécessité : 1 % du 1er janvier
+    au 6 août 2026 (loi de finances n° 25/060, art. 46), 8 % à partir du 7 août 2026 (loi de finances rectificative
+    n° 26/032, art. 13). Les autres taux réduits de 2026 (5 % : billets d'avion du trafic national, intrants du
+    ciment ; 1 % : matières premières minières, huile de palme, construction publique contingentée) ne sont pas
+    modélisés : le modèle n'a qu'un taux réduit, et l'utilisateur ne doit pas y saisir ces achats. Jusqu'en 2025, les
+    billets d'avion du trafic national étaient au taux réduit de 8 %. Datation : date d'entrée en vigueur du texte.
 values:
   2022-01-01:
     value: 0.08
   2023-01-01:
+    value: 0.08
+  2026-01-01:
+    value: 0.01
+  2026-08-07:
     value: 0.08

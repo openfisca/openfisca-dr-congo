@@ -22,6 +22,16 @@ metadata:
         (taux normal de 16 % inchangé) — Journal officiel, n° spécial du 6 janvier 2023 ; lu sur le Code des impôts
         DGI mis à jour au 10 juillet 2023, p. 225-227
       href: https://dgi.gouv.cd/wp-content/uploads/2025/10/CODE-DES-IMPOTS-2023.pdf
+    2026-01-01:
+      title: >-
+        Loi de finances n° 25/060 du 29 décembre 2025 pour l'exercice 2026, art. 46 (art. 35 de l'ordonnance-loi
+        n° 10/001 : taux normal de 16 % inchangé) ; art. 88 (entrée en vigueur le 1er janvier 2026)
+      href: https://www.budget.gouv.cd/wp-content/uploads/budget2026/lf_2026_recettes.pdf
+    2026-08-07:
+      title: >-
+        Loi de finances rectificative n° 26/032 du 7 août 2026, art. 13 (taux normal de 16 % inchangé) ; art. 51 —
+        Journal officiel, première partie, n° spécial du 17 août 2026
+      href: https://journalofficiel.cd/publication/01a25a4b-65e8-73f0-9b61-b7c9538267e1/apercu
   documentation: >-
     Statut des étapes dans la fiche dispositifs/tva.yml : 2012-01-01 annonce (non établi), 2022-01-01 et 2023-01-01
     vérifiés. Pas de TVA avant le 1er janvier 2012 (ICA non modélisé).
@@ -31,4 +41,8 @@ values:
   2022-01-01:
     value: 0.16
   2023-01-01:
+    value: 0.16
+  2026-01-01:
+    value: 0.16
+  2026-08-07:
     value: 0.16
