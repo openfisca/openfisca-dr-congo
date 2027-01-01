@@ -2,13 +2,14 @@ name: Validate YAML
 
 on:
   push:
+    branches: [main]   # pas sur les tags : le control-center ne connaît pas la tâche (cf. openfisca-senegal#170)
   workflow_dispatch:
   pull_request:
     types: [opened, reopened]
 
 jobs:
   validate_yaml:
-    uses: tax-benefit/actions/.github/workflows/validate_yaml.yml@v2.1.0
+    uses: tax-benefit/actions/.github/workflows/validate_yaml.yml@v2.2.0
     with:
       parameters_path: "openfisca_dr_congo/parameters"
     secrets:
