@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.0
+
+* TVA : deux catégories de dépenses de consommation finale à taux réduit (décision Q480 b), paramètres datés du
+  1er janvier 2026 (loi de finances n° 25/060, art. 46 et 88) et du 7 août 2026 (loi de finances rectificative
+  n° 26/032, art. 13 et 51) : taux_reduit_5 (5 %, billets d'avion du trafic national) et taux_reduit_1 (1 %,
+  produits agricoles bruts, puis huiles de palme raffinées sur place) ; variables depenses_tva_taux_reduit_5,
+  depenses_tva_taux_reduit_1, tva_taux_reduit_5, tva_taux_reduit_1, comptées dans tva. Opérations d'entreprise à
+  5 % et 1 % (ciment, mines, construction publique), contingentement et base comprenant les accises (LFR art. 12)
+  non modélisés.
+
 ## 0.3.0
 
 * TVA : taux réduit des produits de première nécessité à 1 % au 1er janvier 2026 (loi de finances n° 25/060,
