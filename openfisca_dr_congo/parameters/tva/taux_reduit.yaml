@@ -34,10 +34,11 @@ metadata:
     classés par l'utilisateur.
     À partir de 2026, le paramètre porte le taux de la liste des produits de première nécessité : 1 % du 1er janvier
     au 6 août 2026 (loi de finances n° 25/060, art. 46), 8 % à partir du 7 août 2026 (loi de finances rectificative
-    n° 26/032, art. 13). Les autres taux réduits de 2026 (5 % : billets d'avion du trafic national, intrants du
-    ciment ; 1 % : matières premières minières, huile de palme, construction publique contingentée) ne sont pas
-    modélisés : le modèle n'a qu'un taux réduit, et l'utilisateur ne doit pas y saisir ces achats. Jusqu'en 2025, les
-    billets d'avion du trafic national étaient au taux réduit de 8 %. Datation : date d'entrée en vigueur du texte.
+    n° 26/032, art. 13). Les autres biens de consommation finale à taux réduit de 2026 ont leurs paramètres :
+    taux_reduit_5 (billets d'avion du trafic national) et taux_reduit_1 (produits agricoles bruts, puis huiles de
+    palme raffinées sur place) ; les opérations d'entreprise à 5 % et 1 % (intrants du ciment, matières minières,
+    construction publique contingentée) ne sont pas modélisées. Jusqu'en 2025, les billets d'avion du trafic
+    national étaient au taux réduit de 8 %. Datation : date d'entrée en vigueur du texte.
 values:
   2022-01-01:
     value: 0.08

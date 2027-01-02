@@ -1,0 +1,32 @@
+description: Taux réduit de 1 % de la TVA (biens de consommation finale hors liste de première nécessité), en part du prix hors taxe
+metadata:
+  unit: /1
+  reference:
+    2026-01-01:
+      title: >-
+        Loi de finances n° 25/060 du 29 décembre 2025 pour l'exercice 2026, art. 46 (art. 35 de l'ordonnance-loi
+        n° 10/001 : taux réduit de 1 %, entre autres sur les produits agricoles bruts) ; art. 88 (entrée en vigueur le
+        1er janvier 2026) ; copie du Ministère du Budget (volume I recettes), p. 32 à 37 et 53 du fichier ; pas de date
+        de publication au Journal officiel (absente du catalogue)
+      href: https://www.budget.gouv.cd/wp-content/uploads/budget2026/lf_2026_recettes.pdf
+    2026-08-07:
+      title: >-
+        Loi de finances rectificative n° 26/032 du 7 août 2026 pour l'exercice 2026, art. 13 (art. 35 de
+        l'ordonnance-loi n° 10/001, par modification de l'art. 46 de la loi de finances 2026 : taux réduit de 1 %,
+        entre autres sur la vente des huiles de palme raffinées produites sur place, sous contingentement fixé par
+        arrêté ; produits agricoles bruts retirés de la liste) ; art. 51 (entrée en vigueur le 7 août 2026) —
+        Journal officiel, première partie, n° spécial du 17 août 2026
+      href: https://journalofficiel.cd/publication/01a25a4b-65e8-73f0-9b61-b7c9538267e1/apercu
+  documentation: >-
+    Catégorie de consommation finale des ménages au taux de 1 %, hors liste de première nécessité (paramètre
+    taux_reduit) : du 1er janvier au 6 août 2026, les produits agricoles bruts ; à partir du 7 août 2026, les huiles de
+    palme raffinées produites sur place (le contingentement fixé par arrêté n'est pas modélisé). Les autres opérations
+    à 1 % (matières premières minières, intrants de l'agro-industrie et du raffinage, construction des projets publics
+    d'intérêt national) sont des achats d'entreprise ou publics et ne sont pas saisis ici. Le modèle est mensuel : le
+    mois d'août 2026 prend la valeur du 1er août. Datation : date d'entrée en vigueur du texte.
+    Valeurs et sources : guide RDC, fiche dispositifs/tva.yml.
+values:
+  2026-01-01:
+    value: 0.01
+  2026-08-07:
+    value: 0.01

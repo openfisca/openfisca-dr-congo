@@ -76,3 +76,44 @@
   output:
     # taux lu au 1er août : 1 % ; 10 100 x 0,01 / 1,01
     tva_taux_reduit: 100
+
+- name: Pas de taux de 5 % ni de 1 % hors liste avant 2026 (billets d'avion au taux réduit de 8 %)
+  period: 2025-12
+  absolute_error_margin: 0.01
+  input:
+    depenses_tva_taux_reduit_5: 10500
+    depenses_tva_taux_reduit_1: 10100
+  output:
+    tva_taux_reduit_5: 0
+    tva_taux_reduit_1: 0
+
+- name: Billets d'avion à 5 % et produits agricoles bruts à 1 % en mars 2026 (loi de finances n° 25/060, art. 46)
+  period: 2026-03
+  absolute_error_margin: 0.01
+  input:
+    depenses_tva_taux_normal: 11600
+    depenses_tva_taux_reduit: 10100
+    depenses_tva_taux_reduit_5: 10500
+    depenses_tva_taux_reduit_1: 20200
+  output:
+    # 10 500 x 0,05 / 1,05 = 500
+    tva_taux_reduit_5: 500
+    # 20 200 x 0,01 / 1,01 = 200
+    tva_taux_reduit_1: 200
+    # 1 600 + 100 + 500 + 200
+    tva: 2400
+
+- name: Septembre 2026 (loi de finances rectificative n° 26/032, art. 13) - huile de palme raffinée à 1 %, billets à 5 %, liste à 8 %
+  period: 2026-09
+  absolute_error_margin: 0.01
+  input:
+    depenses_tva_taux_reduit: 10800
+    depenses_tva_taux_reduit_5: 21000
+    depenses_tva_taux_reduit_1: 30300
+  output:
+    tva_taux_reduit: 800
+    # 21 000 x 0,05 / 1,05 = 1 000
+    tva_taux_reduit_5: 1000
+    # 30 300 x 0,01 / 1,01 = 300
+    tva_taux_reduit_1: 300
+    tva: 2100
